@@ -32,4 +32,6 @@ and compare the result with the line for that file:
 Get-FileHash .\WorldLathe-Setup-Latest.exe -Algorithm SHA256
 ```
 
+Use the name of the file you downloaded, for example `WorldLathe.Setup.<version>.exe`.
+
 The in-app updater does this check, and checks the signature, before it runs a new installer.
