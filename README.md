@@ -1,6 +1,6 @@
 # WorldLathe releases
 
-Windows installers for **WorldLathe**, the worldbuilding and story-planning app (formerly Loreloom).
+Windows installers for **WorldLathe**, the worldbuilding and story-planning app.
 Website: [worldlathe.com](https://worldlathe.com)
 
 - **Latest installer:** [WorldLathe-Setup-Latest.exe](https://github.com/worldlathe/worldlathe-releases/releases/latest/download/WorldLathe-Setup-Latest.exe)
