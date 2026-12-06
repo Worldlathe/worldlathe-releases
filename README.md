@@ -29,7 +29,7 @@ Each release includes `SHA256SUMS.txt`. To check an installer you downloaded, ru
 and compare the result with the line for that file:
 
 ```powershell
-Get-FileHash .\WorldLathe.Setup.0.7.6.exe -Algorithm SHA256
+Get-FileHash .\WorldLathe-Setup-Latest.exe -Algorithm SHA256
 ```
 
 The in-app updater does this check, and checks the signature, before it runs a new installer.
